@@ -8,3 +8,4 @@
 4. https://grosirtopup.com
 5. https://tokotopup.id
 6. https://belanjaweb.com/
+7. https://www.kuropedia.id/reseller
